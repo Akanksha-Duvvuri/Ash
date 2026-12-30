@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": false,
-      "cwd": "/home/akanksha/Desktop/CSE/Mini-linux-shell-in-C",
-      "program": "/home/akanksha/Desktop/CSE/Mini-linux-shell-in-C/build/Debug/outDebug",
+      "cwd": "/home/akanksha/Desktop/Ash",
+      "program": "/home/akanksha/Desktop/Ash/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
